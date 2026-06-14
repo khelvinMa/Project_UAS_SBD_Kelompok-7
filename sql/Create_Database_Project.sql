@@ -1,0 +1,1 @@
+create database Martabak_Yapora;
